@@ -1,8 +1,8 @@
 import streamlit as st
 
-st.title("Meu programa")
-st.write("Alô Ariana Grande")
+st.title("Melhor música da Ariana Grande")
+st.write("off the table!!!!")
 
-nome = st.text_input("Digite o seu nome: ")
-if nome:
-  st.write(nome.upper())
+música = st.text_input("Digite outra música: ")
+if música:
+  st.write(música.upper())
